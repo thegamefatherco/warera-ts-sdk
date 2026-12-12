@@ -2,19 +2,20 @@ speakeasyVersion: 1.680.11
 sources:
     WarEra API:
         sourceNamespace: war-era-api
-        sourceRevisionDigest: sha256:c2ba12323d8a6608d5c15ade878543077a57e7c089c31d815b14204a2db2946d
-        sourceBlobDigest: sha256:225194213e8eb25f32c769c68e4d604c0fa8ac1484239c21aa0de9ce14be78b5
+        sourceRevisionDigest: sha256:d15b8adc02c28b857047f2541f3a4b0cd03479984fba74c4c6ddc68b0631eb7c
+        sourceBlobDigest: sha256:1c517c4b218aadc8cfed1aedfe9a5fe7c060f7d5bda4bc1ee4901b484e9ed292
         tags:
             - latest
+            - speakeasy-sdk-regen-1788494513
             - 0.17.4-beta
 targets:
     warera:
         source: WarEra API
         sourceNamespace: war-era-api
-        sourceRevisionDigest: sha256:c2ba12323d8a6608d5c15ade878543077a57e7c089c31d815b14204a2db2946d
-        sourceBlobDigest: sha256:225194213e8eb25f32c769c68e4d604c0fa8ac1484239c21aa0de9ce14be78b5
+        sourceRevisionDigest: sha256:d15b8adc02c28b857047f2541f3a4b0cd03479984fba74c4c6ddc68b0631eb7c
+        sourceBlobDigest: sha256:1c517c4b218aadc8cfed1aedfe9a5fe7c060f7d5bda4bc1ee4901b484e9ed292
         codeSamplesNamespace: war-era-api-typescript-code-samples
-        codeSamplesRevisionDigest: sha256:d09c88aa887f5f749c3b35ed6d35cf79ff24e01a1dfc7491c7d9878c44fd129e
+        codeSamplesRevisionDigest: sha256:d6cc54bc7469d8dddd0c85745e7b5983a5368da0107733f4f4f2d2715dc31c41
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: latest

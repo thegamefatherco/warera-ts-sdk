@@ -5,13 +5,15 @@ management:
   docVersion: 0.17.4-beta
   speakeasyVersion: 1.680.11
   generationVersion: 2.788.15
-  releaseVersion: 0.3.1
-  configChecksum: 044223ee087788f86cb464acbc13454c
+  releaseVersion: 0.3.2
+  configChecksum: 902cfb59fdb68ccb53fbdba9ea224273
+  repoURL: https://github.com/thegamefatherco/warera-ts-sdk.git
+  installationURL: https://github.com/thegamefatherco/warera-ts-sdk
   published: true
 persistentEdits:
-  generation_id: 5e819abc-3854-4ea2-b4e8-1e94da63c084
-  pristine_commit_hash: 47f58a9fc2fbc101f607d0363bf0a4f434f7213e
-  pristine_tree_hash: 078bae5fa03a56b5a6c3f5a53cdd1e648727909d
+  generation_id: 6eb5eee1-1105-4119-8dfc-cb736b95dfcb
+  pristine_commit_hash: e326028f4139997e14d614f9ba4afc4dfd92d211
+  pristine_tree_hash: 5ec6b222c538c0e6a1b84304973d88a90ac6e550
 features:
   typescript:
     additionalDependencies: 0.1.0
@@ -33,8 +35,8 @@ features:
 trackedFiles:
   .devcontainer/README.md:
     id: b170c0f184ac
-    last_write_checksum: sha1:b6564d2a7c8ae764fff6d1b4666dcd787210a000
-    pristine_git_object: cdef18c30e383534a868742e1b9148f2670606f9
+    last_write_checksum: sha1:ac1b13d664cde872130f4666ac98ecc7fe261f39
+    pristine_git_object: 3fc1a683763483df8ced9ffa863c6ba29d5d9b2a
   .devcontainer/devcontainer.json:
     id: b34062a34eb1
     last_write_checksum: sha1:d0b15193202c961e7d1875864ddb15f9d17c84dd
@@ -477,12 +479,12 @@ trackedFiles:
     pristine_git_object: c2d296036f8b363b711e93dd71344416e7005bd2
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:20d0e5590cd0477d19668f96ebd583155f3e7fc5
-    pristine_git_object: e3d562f4593d31c008a5997ad84112b39381212f
+    last_write_checksum: sha1:ec6e564975b634a06d16745f6df723bea1b47662
+    pristine_git_object: beb5213b7ea269731d6bb338ec47f30e868281fb
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:ef423693e59e2d14951813685476317d8410a970
-    pristine_git_object: bf78a78bbeb50308c5d2e9d6735db2c262c21e3c
+    last_write_checksum: sha1:1c0489423ca04b5480633b753f739d9c3ad844fa
+    pristine_git_object: ce40c19020bf1dc6a75683eea056ce817011ac98
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:ddae0c5319a38d480ed1d7832e0a20385e3f838e
@@ -637,8 +639,8 @@ trackedFiles:
     pristine_git_object: 44be0eae8246521b230e8e711a88eff738fc015d
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:55ee711eb2a8486dbd7c8f584ebfe11f911b7c62
-    pristine_git_object: 1257cd241b756a37e2b6c73e7ae930303170bd22
+    last_write_checksum: sha1:7218522c096744471cfd9c004ed386723b2297c3
+    pristine_git_object: cc18aa176da0d825278d62a614ecdb5ade400e0c
   src/lib/dlv.ts:
     id: b1988214835a
     last_write_checksum: sha1:1dd3e3fbb4550c4bf31f5ef997faff355d6f3250
@@ -1122,3 +1124,69 @@ examples:
           input: {"upgradeType": "breakRoom"}
 examplesVersion: 1.0.2
 generatedTests: {}
+releaseNotes: |
+  ## Typescript SDK Changes:
+  * `warera.companies.getById()`: **Added**
+  * `warera.companies.list()`: **Added**
+  * `warera.countries.getById()`: **Added**
+  * `warera.countries.getAll()`: **Added**
+  * `warera.events.getPaginated()`: **Added**
+  * `warera.governments.getByCountryId()`: **Added**
+  * `warera.regions.getById()`: **Added**
+  * `warera.regions.list()`: **Added**
+  * `warera.battles.getById()`: **Added**
+  * `warera.battles.getLiveData()`: **Added**
+  * `warera.battles.list()`: **Added**
+  * `warera.rounds.getById()`: **Added**
+  * `warera.round.getLastHits()`: **Added**
+  * `warera.battleRankings.get()`: **Added**
+  * `warera.itemTradings.getPrices()`: **Added**
+  * `warera.tradingOrders.getTop()`: **Added**
+  * `warera.itemOffers.getById()`: **Added**
+  * `warera.workOffers.getById()`: **Added**
+  * `warera.workOffers.getByCompanyId()`: **Added**
+  * `warera.workOffers.getPaginated()`: **Added**
+  * `warera.rankings.get()`: **Added**
+  * `warera.search.global()`: **Added**
+  * `warera.gameConfig.getDates()`: **Added**
+  * `warera.gameConfig.get()`: **Added**
+  * `warera.users.getLite()`: **Added**
+  * `warera.users.listByCountry()`: **Added**
+  * `warera.articles.getById()`: **Added**
+  * `warera.articles.listPaginated()`: **Added**
+  * `warera.mus.getById()`: **Added**
+  * `warera.militaryUnits.getPaginated()`: **Added**
+  * `warera.transactions.listPaginated()`: **Added**
+  * `warera.upgrades.getByTypeAndEntity()`: **Added**
+  * `warera.company.company.getById()`: **Deleted** **Breaking** :warning:
+  * `warera.company.company.getCompanies()`: **Deleted** **Breaking** :warning:
+  * `warera.country.country.getCountryById()`: **Deleted** **Breaking** :warning:
+  * `warera.country.country.getAllCountries()`: **Deleted** **Breaking** :warning:
+  * `warera.event.event.getEventsPaginated()`: **Deleted** **Breaking** :warning:
+  * `warera.government.government.getByCountryId()`: **Deleted** **Breaking** :warning:
+  * `warera.region.region.getById()`: **Deleted** **Breaking** :warning:
+  * `warera.region.region.getRegionsObject()`: **Deleted** **Breaking** :warning:
+  * `warera.battle.battle.getById()`: **Deleted** **Breaking** :warning:
+  * `warera.battle.battle.getLiveBattleData()`: **Deleted** **Breaking** :warning:
+  * `warera.battle.battle.getBattles()`: **Deleted** **Breaking** :warning:
+  * `warera.round.round.getById()`: **Deleted** **Breaking** :warning:
+  * `warera.round.round.getLastHits()`: **Deleted** **Breaking** :warning:
+  * `warera.battleRanking.battleRanking.getRanking()`: **Deleted** **Breaking** :warning:
+  * `warera.itemTrading.itemTrading.getPrices()`: **Deleted** **Breaking** :warning:
+  * `warera.tradingOrder.tradingOrder.getTopOrders()`: **Deleted** **Breaking** :warning:
+  * `warera.itemOffer.itemOffer.getById()`: **Deleted** **Breaking** :warning:
+  * `warera.workOffer.workOffer.getById()`: **Deleted** **Breaking** :warning:
+  * `warera.workOffer.workOffer.getWorkOfferByCompanyId()`: **Deleted** **Breaking** :warning:
+  * `warera.workOffer.workOffer.getWorkOffersPaginated()`: **Deleted** **Breaking** :warning:
+  * `warera.ranking.ranking.getRanking()`: **Deleted** **Breaking** :warning:
+  * `warera.search.search.searchAnything()`: **Deleted** **Breaking** :warning:
+  * `warera.gameConfig.gameConfig.getDates()`: **Deleted** **Breaking** :warning:
+  * `warera.gameConfig.gameConfig.getGameConfig()`: **Deleted** **Breaking** :warning:
+  * `warera.user.user.getUserLite()`: **Deleted** **Breaking** :warning:
+  * `warera.user.user.getUsersByCountry()`: **Deleted** **Breaking** :warning:
+  * `warera.article.article.getArticleById()`: **Deleted** **Breaking** :warning:
+  * `warera.article.article.getArticlesPaginated()`: **Deleted** **Breaking** :warning:
+  * `warera.mu.mu.getById()`: **Deleted** **Breaking** :warning:
+  * `warera.mu.mu.getManyPaginated()`: **Deleted** **Breaking** :warning:
+  * `warera.transaction.transaction.getPaginatedTransactions()`: **Deleted** **Breaking** :warning:
+  * `warera.upgrade.upgrade.getUpgradeByTypeAndEntity()`: **Deleted** **Breaking** :warning:
